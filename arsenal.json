@@ -1,13 +1,13 @@
 {
   "last": {
-    "home": "Brentford",
+    "home": "Tottenham Hotspur",
     "away": "Arsenal",
     "homeScore": "1",
     "awayScore": "1",
     "status": "FT",
     "league": "English Premier League",
-    "venue": "Brentford Community Stadium",
-    "date": "03/12/2026"
+    "venue": "Tottenham Hotspur Stadium",
+    "date": "07/12/2026"
   },
   "next": {
     "event": "Tottenham Hotspur vs Arsenal",
@@ -20,5 +20,5 @@
     "day": "Mon"
   },
   "timezone": "Asia/Kuala_Lumpur",
-  "updated": "06/12, 21:29"
+  "updated": "07/12, 05:52"
 }
