@@ -10,15 +10,15 @@
     "date": "07/12/2026"
   },
   "next": {
-    "event": "Tottenham Hotspur vs Arsenal",
-    "home": "Tottenham Hotspur",
-    "away": "Arsenal",
-    "league": "English Premier League",
-    "venue": "Tottenham Hotspur Stadium",
-    "date": "07/12/2026",
-    "time": "00:30",
-    "day": "Mon"
+    "event": "Arsenal vs Real Madrid",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "league": "UEFA Champions League",
+    "venue": "Emirates Stadium",
+    "date": "10/12/2026",
+    "time": "04:00",
+    "day": "Thu"
   },
   "timezone": "Asia/Kuala_Lumpur",
-  "updated": "07/12, 05:52"
+  "updated": "07/12, 11:30"
 }
