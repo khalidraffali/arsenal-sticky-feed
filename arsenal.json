@@ -1,24 +1,24 @@
 {
   "last": {
-    "home": "Tottenham Hotspur",
-    "away": "Arsenal",
-    "homeScore": "1",
-    "awayScore": "1",
-    "status": "FT",
-    "league": "English Premier League",
-    "venue": "Tottenham Hotspur Stadium",
-    "date": "07/12/2026"
-  },
-  "next": {
-    "event": "Arsenal vs Real Madrid",
     "home": "Arsenal",
     "away": "Real Madrid",
+    "homeScore": "2",
+    "awayScore": "4",
+    "status": "FT",
     "league": "UEFA Champions League",
     "venue": "Emirates Stadium",
-    "date": "10/12/2026",
-    "time": "04:00",
-    "day": "Thu"
+    "date": "10/12/2026"
+  },
+  "next": {
+    "event": "Arsenal vs Bournemouth",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "league": "English Premier League",
+    "venue": "Emirates Stadium",
+    "date": "13/12/2026",
+    "time": "22:00",
+    "day": "Sun"
   },
   "timezone": "Asia/Kuala_Lumpur",
-  "updated": "10/12, 04:56"
+  "updated": "10/12, 18:24"
 }
