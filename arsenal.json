@@ -1,13 +1,13 @@
 {
   "last": {
     "home": "Arsenal",
-    "away": "Bournemouth",
-    "homeScore": "4",
-    "awayScore": "1",
+    "away": "Manchester United",
+    "homeScore": "3",
+    "awayScore": "2",
     "status": "FT",
     "league": "English Premier League",
     "venue": "Emirates Stadium",
-    "date": "13/12/2026"
+    "date": "21/12/2026"
   },
   "next": {
     "event": "Arsenal vs Manchester United",
@@ -20,5 +20,5 @@
     "day": "Mon"
   },
   "timezone": "Asia/Kuala_Lumpur",
-  "updated": "20/12, 22:32"
+  "updated": "21/12, 04:04"
 }
