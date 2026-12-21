@@ -10,15 +10,15 @@
     "date": "21/12/2026"
   },
   "next": {
-    "event": "Arsenal vs Manchester United",
-    "home": "Arsenal",
-    "away": "Manchester United",
+    "event": "Crystal Palace vs Arsenal",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
     "league": "English Premier League",
-    "venue": "Emirates Stadium",
-    "date": "21/12/2026",
-    "time": "00:30",
+    "venue": "Selhurst Park",
+    "date": "28/12/2026",
+    "time": "03:00",
     "day": "Mon"
   },
   "timezone": "Asia/Kuala_Lumpur",
-  "updated": "21/12, 07:33"
+  "updated": "21/12, 13:38"
 }
