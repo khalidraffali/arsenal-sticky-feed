@@ -1,24 +1,24 @@
 {
   "last": {
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "homeScore": "1",
-    "awayScore": "1",
-    "status": "FT",
-    "league": "English Premier League",
-    "venue": "Selhurst Park",
-    "date": "28/12/2026"
-  },
-  "next": {
-    "event": "Fulham vs Arsenal",
     "home": "Fulham",
     "away": "Arsenal",
+    "homeScore": "1",
+    "awayScore": "2",
+    "status": "FT",
     "league": "English Premier League",
     "venue": "Craven Cottage",
-    "date": "31/12/2026",
-    "time": "03:30",
-    "day": "Thu"
+    "date": "31/12/2026"
+  },
+  "next": {
+    "event": "Arsenal vs Ipswich Town",
+    "home": "Arsenal",
+    "away": "Ipswich Town",
+    "league": "English Premier League",
+    "venue": "Emirates Stadium",
+    "date": "02/01/2027",
+    "time": "23:00",
+    "day": "Sat"
   },
   "timezone": "Asia/Kuala_Lumpur",
-  "updated": "31/12, 03:30"
+  "updated": "31/12, 09:02"
 }
